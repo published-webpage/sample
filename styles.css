@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.splash * {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Base splash styling */
+.splash {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  color: white;
+  text-align: center;
+  opacity: 1;
+  transition: opacity 1s ease; /* fade-out */
+}
+
+/* Backgrounds for each splash */
+.splash1 {
+  background-color: #daa4f7; /* fallback pink */
+  background-image: url("bgsticker.png");
+  background-repeat: repeat;       /* repeat the image */
+  background-position: top left;   /* start from top-left */
+  background-size: 150px 150px;      /* small size so it repeats */
+}
+
+.splash2 {
+  background-color: #daa4f7; /* fallback pink */
+  background-image: url("bgsticker.png");
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 150px 150px;
+}
+
+.hidden {
+  display: none;
+}
+
+.splash.hide {
+  opacity: 0;
+}
+
+/* Text style with fade-in effect */
+.splash h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  line-height: 1.2;
+  opacity: 0; /* start hidden */
+  animation: fadeIn 2s ease forwards;
+}
+
+.highlight {
+  color: #ff6ec7;
+  font-weight: bold;
+}
+
+/* Fade-in keyframes */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
